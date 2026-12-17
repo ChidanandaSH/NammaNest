@@ -1,0 +1,1 @@
+export default function MapMarker() { return <div>Map Marker</div>; }

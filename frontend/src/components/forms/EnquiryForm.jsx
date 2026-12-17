@@ -1,0 +1,1 @@
+export default function EnquiryForm() { return <form>Enquiry Form</form>; }

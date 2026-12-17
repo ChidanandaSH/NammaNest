@@ -1,0 +1,1 @@
+export default function ComparisonTable() { return <div>Comparison Table</div>; }
